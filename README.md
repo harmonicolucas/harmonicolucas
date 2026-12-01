@@ -43,8 +43,8 @@ Gosto de software que ainda tem de responder quando a rede falha ou o registo ve
 <h3 align="left">GitHub</h3>
 
 <p>
-  <img align="left" alt="Estatisticas do GitHub" height="180" src="https://github-readme-stats.vercel.app/api?username=harmonicolucas&show_icons=true&locale=pt-br&hide=contribs&bg_color=0d0d0d&title_color=F4EFE6&text_color=D9D4CC&icon_color=C4A574&border_color=2A2A2A&ring_color=C4A574&custom_title=GitHub" />
-  <img align="left" alt="Linguagens mais usadas" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harmonicolucas&layout=compact&langs_count=8&bg_color=0d0d0d&title_color=F4EFE6&text_color=D9D4CC&icon_color=C4A574&border_color=2A2A2A&custom_title=Linguagens" />
+  <img align="left" alt="Estatisticas do GitHub" height="165" src="https://github-readme-stats-one.vercel.app/api?username=harmonicolucas&show_icons=true&bg_color=0d0d0d&title_color=F4EFE6&text_color=D9D4CC&icon_color=C4A574&border_color=2A2A2A" />
+  <img align="left" alt="Linguagens mais usadas" height="165" src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=harmonicolucas&layout=compact&langs_count=6&bg_color=0d0d0d&title_color=F4EFE6&text_color=D9D4CC&icon_color=C4A574&border_color=2A2A2A" />
 </p>
 
 <br clear="both"/>
