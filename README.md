@@ -1,8 +1,8 @@
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1400&color=F4EFE6&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I%27m+Harm%C3%B3nico+Lucas">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1400&color=1C1915&center=true&vCenter=true&width=760&height=60&lines=Hi%2C+I%27m+Harm%C3%B3nico+Lucas" alt="Hi, I'm Harmonico Lucas">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1400&color=F4EFE6&center=true&vCenter=true&repeat=false&width=760&height=60&lines=Hi%2C+I%27m+Harm%C3%B3nico+Lucas">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2800&pause=1400&color=1C1915&center=true&vCenter=true&repeat=false&width=760&height=60&lines=Hi%2C+I%27m+Harm%C3%B3nico+Lucas" alt="Hi, I'm Harmonico Lucas">
   </picture>
 
 **Computer Engineer | Software Developer | AI & Data Enthusiast**
